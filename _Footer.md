@@ -1,1 +1,1 @@
-Created by EldzejGM Polish Developer and programmer
+Created by EldzejGM Polish Developer
